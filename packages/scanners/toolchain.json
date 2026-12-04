@@ -491,37 +491,37 @@
       }
     },
     "tflint": {
-      "version": "0.64.0",
+      "version": "0.66.0",
       "method": "github-release",
       "repo": "terraform-linters/tflint",
-      "tag": "v0.64.0",
+      "tag": "v0.66.0",
       "binary": "tflint",
       "assets": {
         "darwin-arm64": {
           "name": "tflint_darwin_arm64.zip",
-          "url": "https://github.com/terraform-linters/tflint/releases/download/v0.64.0/tflint_darwin_arm64.zip",
-          "sha256": "2496e9cb3d24992d553b45e7c87a0fdc9449ca975233876247a9bfeda857e6c0",
+          "url": "https://github.com/terraform-linters/tflint/releases/download/v0.66.0/tflint_darwin_arm64.zip",
+          "sha256": "859b26af07ead7e65cee7eec9d050b2e2571dc28395b7a39191cae088cd67803",
           "archive": "zip",
           "binaryPath": "tflint"
         },
         "darwin-x64": {
           "name": "tflint_darwin_amd64.zip",
-          "url": "https://github.com/terraform-linters/tflint/releases/download/v0.64.0/tflint_darwin_amd64.zip",
-          "sha256": "0f3a9fd17526014646a2dfc3f9122f7b4161abe3d6b0f0f03f9014483ddf4d19",
+          "url": "https://github.com/terraform-linters/tflint/releases/download/v0.66.0/tflint_darwin_amd64.zip",
+          "sha256": "e2d98b60adb2602a252ee9efb036e237edf13c8fda91f4d513d3357e1a01a889",
           "archive": "zip",
           "binaryPath": "tflint"
         },
         "linux-x64": {
           "name": "tflint_linux_amd64.zip",
-          "url": "https://github.com/terraform-linters/tflint/releases/download/v0.64.0/tflint_linux_amd64.zip",
-          "sha256": "cca9d13e2e1d7a2c627af60ff899a3c9b74212899416aeb96ec764d2ef954537",
+          "url": "https://github.com/terraform-linters/tflint/releases/download/v0.66.0/tflint_linux_amd64.zip",
+          "sha256": "22be11cadc25cd02401e94c0ccc91aa63467debb8485c2a755d98f4c0a9d1e2e",
           "archive": "zip",
           "binaryPath": "tflint"
         },
         "linux-arm64": {
           "name": "tflint_linux_arm64.zip",
-          "url": "https://github.com/terraform-linters/tflint/releases/download/v0.64.0/tflint_linux_arm64.zip",
-          "sha256": "560da89aacf59389d4eb029730dd5b109b7288096c32f2726a0d9e783a5ea8eb",
+          "url": "https://github.com/terraform-linters/tflint/releases/download/v0.66.0/tflint_linux_arm64.zip",
+          "sha256": "1105a0a5ddee7cdac7957a3475571a946b839192ea1bc0c722c6c4686001067e",
           "archive": "zip",
           "binaryPath": "tflint"
         }
