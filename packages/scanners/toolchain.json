@@ -410,37 +410,37 @@
       }
     },
     "squawk": {
-      "version": "2.66.0",
+      "version": "2.74.0",
       "method": "github-release",
       "repo": "sbdchd/squawk",
-      "tag": "v2.66.0",
+      "tag": "v2.74.0",
       "binary": "squawk",
       "assets": {
         "darwin-arm64": {
           "name": "squawk-darwin-arm64",
-          "url": "https://github.com/sbdchd/squawk/releases/download/v2.66.0/squawk-darwin-arm64",
-          "sha256": "d273f3a234b81b8d540b2cdf1b07ed84f719a3ab11b47d6f3efe96baaf21b40b",
+          "url": "https://github.com/sbdchd/squawk/releases/download/v2.74.0/squawk-darwin-arm64",
+          "sha256": "026890261715b55cd5bbc591ce763b485d72fff5252a5bf2bd035b9f8ea54f09",
           "archive": "none",
           "binaryPath": "squawk-darwin-arm64"
         },
         "darwin-x64": {
           "name": "squawk-darwin-x64",
-          "url": "https://github.com/sbdchd/squawk/releases/download/v2.66.0/squawk-darwin-x64",
-          "sha256": "e361365762a6bf11abbef746d29ff46ac0b4feba43df2f0570595f06c67d7daf",
+          "url": "https://github.com/sbdchd/squawk/releases/download/v2.74.0/squawk-darwin-x64",
+          "sha256": "3f296928f6e33b1c0384fa5e34600b6e35f3f571d336b15e040dd50305d15fd7",
           "archive": "none",
           "binaryPath": "squawk-darwin-x64"
         },
         "linux-x64": {
           "name": "squawk-linux-x64",
-          "url": "https://github.com/sbdchd/squawk/releases/download/v2.66.0/squawk-linux-x64",
-          "sha256": "e7965f8146b53cfa7a4625ceecfea5c6aeb35add39132210aa60b11ae180b9f4",
+          "url": "https://github.com/sbdchd/squawk/releases/download/v2.74.0/squawk-linux-x64",
+          "sha256": "62e2df12169cfdc77bb5f151261cdce419db9b72c49816d6fbcc421314bf1083",
           "archive": "none",
           "binaryPath": "squawk-linux-x64"
         },
         "linux-arm64": {
           "name": "squawk-linux-arm64",
-          "url": "https://github.com/sbdchd/squawk/releases/download/v2.66.0/squawk-linux-arm64",
-          "sha256": "04455267bb895de1568dc24e52eb062b311096ad614c3e15a77cf8a7b3483c2a",
+          "url": "https://github.com/sbdchd/squawk/releases/download/v2.74.0/squawk-linux-arm64",
+          "sha256": "89aacf30e03ab578b4c750a111fbfc9eb9077ea5a485b22cc5d8f8be03aa815d",
           "archive": "none",
           "binaryPath": "squawk-linux-arm64"
         }
